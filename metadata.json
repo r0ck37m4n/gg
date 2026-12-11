@@ -1,0 +1,6 @@
+{
+  "name": "LogoStore",
+  "description": "Curated digital logo marketplace for ready-to-launch brand marks, vector identity packs, and exclusive commercial licensing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
